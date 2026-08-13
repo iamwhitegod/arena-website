@@ -1,13 +1,11 @@
-# Arena website
+# Arena Website
 
-Arena is an AI-powered, open-source, local-first video clipping engine for the terminal that automatically finds the best moments in your videos and exports platform-ready clips for TikTok, Reels, and Shorts. This directory contains its Next.js 16 marketing and documentation website.
+This repository contains the Next.js marketing and public product website for [Arena](https://github.com/iamwhitegod/arena), the open-source, local-first video clipping engine.
 
 ## Development
 
-From `website/`:
-
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
@@ -20,15 +18,23 @@ npm run lint
 npm run build
 ```
 
-Use the Node.js version supported by the root project policy. Read [`AGENTS.md`](./AGENTS.md) before changing the site because the installed Next.js version may differ from older conventions.
+Use Node.js 22–24. Read [`AGENTS.md`](./AGENTS.md) before changing the site because the installed Next.js version may differ from older conventions.
 
 ## Documentation sources
 
-The website presents product documentation, but the repository Markdown remains canonical:
+This website presents released product documentation, but Arena OSS remains the canonical technical source:
 
-- [Documentation index](../docs/README.md)
-- [Installation](../docs/getting-started/installation.md)
-- [CLI reference](../docs/reference/cli.md)
-- [Arena Cloud proposals](../docs/cloud/plan.md)
+- [Documentation index](https://github.com/iamwhitegod/arena/blob/main/docs/README.md)
+- [Installation](https://github.com/iamwhitegod/arena/blob/main/docs/getting-started/installation.md)
+- [CLI reference](https://github.com/iamwhitegod/arena/blob/main/docs/reference/cli.md)
+- [Arena Cloud proposals](https://github.com/iamwhitegod/arena/blob/main/docs/cloud/plan.md)
 
-When website copy changes command behavior, installation requirements, pricing proposals, or support claims, update the canonical Markdown in the same change.
+When website copy needs a technical behavior, installation requirement, or Cloud contract change, update Arena OSS first and then update this repository from the released source.
+
+## Repository boundary
+
+- This repository does not import Arena OSS or Cloud source through sibling filesystem paths.
+- Public release facts come from published packages, releases, containers, schemas, or explicit APIs.
+- Authenticated Cloud application code belongs in the private `arena-cloud` repository.
+
+See [CONTRIBUTING.md](./CONTRIBUTING.md) for the contribution and verification workflow.

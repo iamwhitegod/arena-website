@@ -1,0 +1,6 @@
+# Website ownership and deployment boundaries
+* @iamwhitegod
+/.github/ @iamwhitegod
+/src/ @iamwhitegod
+/package.json @iamwhitegod
+/package-lock.json @iamwhitegod
